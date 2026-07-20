@@ -46,8 +46,12 @@
     Plan nauki Backend .NET/C\#
   ]
   #v(0.3em)
-  #text(size: 13pt, fill: gray)[
-    Od zera do pracy w Polsce — 2026
+  #text(size: 13pt, fill: rgb("#c05621"))[
+    Tryb intensywny — 6 h/dzień
+  ]
+  #v(0.3em)
+  #text(size: 12pt, fill: gray)[
+    Od zera do pracy w Polsce — cel: 4–6 miesięcy
   ]
   #v(0.5em)
   #text(size: 10pt, fill: gray)[
@@ -59,9 +63,11 @@
 
 = Wprowadzenie
 
-Ten dokument to kompletny plan nauki backendu w technologii .NET/C\#, przygotowany na podstawie analizy aktualnych ofert pracy w Polsce (Just Join IT, No Fluff Jobs, The Protocol, Bulldogjob — 2025/2026).
+Ten dokument to *przyspieszony* plan nauki backendu w technologii .NET/C\#, przygotowany na podstawie analizy aktualnych ofert pracy w Polsce (Just Join IT, No Fluff Jobs, The Protocol, Bulldogjob — 2025/2026).
 
-*Cel:* osiągnąć poziom junior .NET Backend Developer i zacząć aplikować na stanowiska w Polsce.
+*Cel:* osiągnąć poziom junior .NET Backend Developer i znaleźć pracę lub staż w ciągu *4–6 miesięcy* przy nauce *6 godzin dziennie*.
+
+*Kluczowa zasada:* mniej teorii, więcej kodu. Jeden dobry projekt na GitHubie jest wart więcej niż trzy słabe.
 
 = Rynek pracy w Polsce (2025–2026)
 
@@ -111,96 +117,136 @@ Na podstawie ofert m.in. Reply, Ideo, Airbus/Skywise, DTiQ, ERKADO.
   [Angielski], [Min. czytanie dokumentacji (często B2 w zespołach międzynarodowych)],
 )
 
-== Mile widziane (przewaga na rynku)
+== Mile widziane (dodaj PO znalezieniu pracy)
 
-- Testy jednostkowe (xUnit, NUnit)
-- Docker (Dockerfile, docker-compose)
-- Azure lub AWS (deploy API, App Service, baza w chmurze)
-- CI/CD (GitHub Actions)
-- Scrum/Agile, Jira
-- Podstawy HTML/CSS/JS
-- Wzorce: Repository, Dependency Injection, podstawy SOLID
+- Docker, Azure, CI/CD — uczysz po pierwszym projekcie na GitHubie
+- Testy jednostkowe (xUnit) — *wymagane w planie*, ale nie przed API
+- Scrum/Agile, Jira — poznasz w pracy
+- Frontend (React, Angular) — *nie ucz się teraz*
 
-== Czego NIE wymagają na start
+== Czego POMIŃ na start (oszczędzasz 3–4 tygodnie)
 
-- Mikroserwisy, Kafka, Kubernetes (to poziom mid/senior)
-- Zaawansowana architektura (Clean Architecture — nice to have)
-- Certyfikaty Microsoft (pomagają, ale portfolio ważniejsze)
+#table(
+  columns: (1fr, 1.5fr),
+  inset: 7pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Pomiń teraz*], [*Dlaczego*],
+  [Docker, Azure, CI/CD], [Dodaj po pierwszym projekcie na GitHubie],
+  [Clean Architecture, DDD], [Junior tego nie oczekuje],
+  [Drugi/trzeci projekt przed aplikowaniem], [1 dobry > 3 słabe],
+  [LeetCode hard], [Max 30 min/dzień na łatwe zadania],
+  [Frontend (React, Angular)], [Rozprasza — skup się na backendzie],
+  [Certyfikaty Microsoft], [Portfolio > certyfikat],
+)
 
-= Realistyczny horyzont czasowy
+= Horyzont czasowy — tryb 6 h/dzień
+
+#table(
+  columns: (1fr, 1.2fr, 2fr),
+  inset: 7pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Etap*], [*Czas*], [*Co osiągasz*],
+  [Miesiąc 1], [4 tygodnie], [C\#, OOP, SQL — solidne podstawy],
+  [Miesiąc 2], [4 tygodnie], [ASP.NET Core Web API + EF Core + Projekt 1],
+  [Miesiąc 3], [4 tygodnie], [Projekt flagowy + testy + *zacznij aplikować*],
+  [Miesiąc 4], [4 tygodnie], [Portfolio + masowe aplikowanie + rozmowy],
+  [Miesiąc 5+], [—], [Staż / praca / poprawki portfolio],
+)
+
+#v(0.5em)
+
+*Realistyczne oczekiwania przy 6 h/dzień:*
 
 #table(
   columns: (1.2fr, 1fr),
+  inset: 7pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Scenariusz*], [*Kiedy*],
+  [Optymistyczny], [Staż / junior za 4–5 miesięcy],
+  [Realistyczny], [Pierwsza praca za 5–7 miesięcy],
+  [Pesymistyczny], [8–10 miesięcy (trudny rynek juniorów)],
+)
+
+Potrzebujesz ok. *400–600 godzin* praktyki. Przy 6 h/dzień × 6 dni = *36 h/tygodniowo* → ok. *11–17 tygodni* czystej nauki.
+
+= Podział czasu — 6 h dziennie
+
+#table(
+  columns: (0.6fr, 2fr),
   inset: 8pt,
   stroke: 0.5pt + gray,
   fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
-  [*Tempo nauki*], [*Czas do aplikowania*],
-  [1–2 h/dzień], [12–18 miesięcy],
-  [2–3 h/dzień], [8–12 miesięcy],
-  [4–6 h/dzień (intensywnie)], [6–9 miesięcy],
+  [*Godziny*], [*Aktywność*],
+  [4 h], [Pisanie kodu (projekty, ćwiczenia)],
+  [1 h], [Teoria (wideo, Microsoft Learn, dokumentacja)],
+  [1 h], [Angielski / przygotowanie do rozmów / aplikowanie (od mies. 3)],
 )
 
-Potrzebujesz ok. *400–600 godzin* praktycznej nauki + 2–3 solidne projekty w portfolio.
+*Zasada:* 70% kod, 20% teoria, 10% rekrutacja — od razu, nie na końcu.
 
-= Plan nauki — 10 miesięcy
+= Plan nauki — 4 miesiące (intensywny)
 
-== FAZA 0: Setup (tydzień 1)
+== FAZA 0: Setup — UKOŃCZONA ✓
 
 *Cel:* Działające środowisko.
 
-+ Zainstaluj:
-  - .NET SDK (najnowsza LTS) — dotnet.microsoft.com/download
-  - Visual Studio Community lub VS Code + C\# Dev Kit
-  - Git — git-scm.com
-  - SQL Server Express + SSMS *lub* PostgreSQL + pgAdmin
-  - Postman (testowanie API)
-+ Załóż konto na GitHub
-+ Utwórz repo `NaukaBackend` i commituj codziennie
+#table(
+  columns: (0.3fr, 1.5fr, 1fr),
+  inset: 6pt,
+  stroke: 0.5pt + gray,
+  [✅], [.NET SDK 8 (LTS)], [8.0.423],
+  [✅], [Git], [2.52.0],
+  [✅], [VS Code / Cursor], [zainstalowany],
+  [✅], [PostgreSQL 17 + pgAdmin 4], [działa],
+  [✅], [Postman], [12.20],
+  [✅], [GitHub CLI (gh)], [wymaga logowania],
+  [⬜], [Konto GitHub + repo zdalne], [gh auth login],
+  [⬜], [Rozszerzenie C\# w Cursor], [Extensions → C\# Dev Kit],
+)
 
-== FAZA 1: Podstawy C\# (tygodnie 2–6, ~60 h)
+== FAZA 1: Fundamenty — Miesiąc 1 (tygodnie 1–4, ~144 h)
 
-*Cel:* Pisać proste programy konsolowe.
+*Cel:* C\#, OOP i SQL — wszystko w jednym miesiącu.
+
+=== Tydzień 1–2: C\# podstawy (~72 h)
 
 *Tematy:* zmienne, typy, operatory, warunki, pętle, tablice, List, Dictionary, metody, wyjątki, podstawy async/await.
 
-*Ćwiczenia:*
-- Kalkulator konsolowy
-- Lista zadań (To-Do) w konsoli
+*Ćwiczenia (każde = osobny program konsolowy):*
+- Kalkulator
+- Lista zadań (To-Do)
 - Gra „zgadywanka"
 - Konwerter walut
+- 10+ małych programów z Microsoft Learn
 
-*Materiały:*
-- Microsoft Learn — C\# (learn.microsoft.com/pl-pl/dotnet/csharp/)
-- YouTube: IAmTimCorey (C\# Basics)
-- Książka: „C\# 12 i .NET 8" — W. Price (opcjonalnie)
+*Materiały:* Microsoft Learn — C\#, YouTube: IAmTimCorey (C\# Basics)
 
-*Kryterium przejścia:* Samodzielnie napiszesz program konsolowy z klasami, listami i obsługą błędów.
+=== Tydzień 3: OOP (~36 h)
 
-== FAZA 2: Programowanie obiektowe (tygodnie 7–10, ~40 h)
+*Tematy:* klasy, obiekty, konstruktory, dziedziczenie, polimorfizm, interfejsy, enkapsulacja, static, record.
 
-*Cel:* Myśleć w klasach i obiektach.
+*Projekt:* System biblioteczny — klasy Book, Reader, Loan, interfejs ILoanable.
 
-*Tematy:* klasy, obiekty, konstruktory, dziedziczenie, polimorfizm, interfejsy, enkapsulacja, static, record, podstawy SOLID.
+=== Tydzień 4: SQL (~36 h)
 
-*Projekt:* System biblioteczny — książki, czytelnicy, wypożyczenia (klasy Book, Reader, Loan, interfejs ILoanable).
+*Tematy:* tabele, klucze, SELECT/WHERE/JOIN/GROUP BY, INSERT/UPDATE/DELETE, normalizacja.
 
-== FAZA 3: Bazy danych i SQL (tygodnie 11–14, ~40 h)
+*Ćwiczenia:* Baza sklepu (Products, Categories, Orders, OrderItems) w pgAdmin + SQLBolt (lekcje 1–12).
 
-*Cel:* Projektować tabele i pisać zapytania.
+*Kryterium przejścia:* Piszesz klasy w C\#, projektujesz tabele i piszesz zapytania SQL z JOIN.
 
-*Tematy:* tabele, klucze główne/obce, SELECT/WHERE/JOIN/GROUP BY, INSERT/UPDATE/DELETE, normalizacja, indeksy.
+== FAZA 2: Web API — Miesiąc 2 (tygodnie 5–8, ~144 h)
 
-*Ćwiczenia:* Baza sklepu (Products, Categories, Orders, OrderItems) + zapytania analityczne.
+*Cel:* Działające REST API na GitHubie z README.
 
-*Materiały:* SQLBolt (sqlbolt.com), W3Schools SQL, kurs SQL na YouTube po polsku.
+=== Tydzień 5–6: ASP.NET Core Web API (~72 h)
 
-== FAZA 4: ASP.NET Core Web API (tygodnie 15–22, ~80 h)
+*Tematy:* REST, kontrolery, routing, modele/DTO, walidacja, Dependency Injection, middleware, Swagger.
 
-*Cel:* Budować REST API — serce pracy backendowca.
-
-*Tematy:* architektura REST, kontrolery, routing, modele/DTO, walidacja, Dependency Injection, middleware, Swagger/OpenAPI, podstawy JWT.
-
-*Projekt \#1 — Task Manager API:*
+*Projekt 1 — Task Manager API:*
 
 #code-block("GET    /api/tasks
 GET    /api/tasks/{id}
@@ -209,73 +255,85 @@ PUT    /api/tasks/{id}
 DELETE /api/tasks/{id}
 GET    /api/tasks?status=done&priority=high")
 
-*Materiały:* Microsoft Learn — ASP.NET Core, YouTube: Les Jackson „Build REST API ASP.NET Core".
+=== Tydzień 7–8: Entity Framework Core (~72 h)
 
-== FAZA 5: Entity Framework Core (tygodnie 23–28, ~50 h)
+*Tematy:* Code First, DbContext, DbSet, migracje, relacje, LINQ to Entities.
 
-*Cel:* Łączyć C\# z bazą danych profesjonalnie.
-
-*Tematy:* Code First, DbContext, DbSet, migracje, relacje 1:1/1:N/N:N, LINQ to Entities, eager/lazy loading, wzorzec Repository.
-
-*Projekt \#2 — E-Commerce API:*
-- Encje: Product, Category, Customer, Order, OrderItem
-- CRUD produktów i kategorii, składanie zamówień
+*Rozbudowa Task Manager API:*
+- Podłączenie PostgreSQL przez EF Core
+- Migracje bazy danych
 - Filtrowanie, paginacja, sortowanie
+- README na GitHubie (PL + EN)
 
-== FAZA 6: Git, testy, dobre praktyki (tygodnie 29–32, ~40 h)
+*Materiały:* Microsoft Learn — ASP.NET Core + EF Core, YouTube: Les Jackson.
 
-*Cel:* Pracować jak w prawdziwym zespole.
+*Kryterium przejścia:* Działające API z bazą danych, Swagger, README na GitHubie.
 
-*Git:* init, add, commit, push, pull, branche, merge, Pull Request, .gitignore.
+== FAZA 3: Projekt flagowy — Miesiąc 3 (tygodnie 9–12, ~144 h)
 
-*Testy:* xUnit/NUnit, Arrange-Act-Assert, mockowanie (Moq), testowanie serwisów i kontrolerów.
+*Cel:* Jeden projekt, który pokażesz rekruterowi. *Zacznij aplikować od tygodnia 12.*
 
-*Dobre praktyki:* struktura folderów (Controllers/, Services/, Models/, Data/), logowanie (ILogger/Serilog), global exception handler.
-
-*Zadanie:* Dodaj min. 10 testów jednostkowych do Projektu \#2.
-
-== FAZA 7: Projekt flagowy + portfolio (tygodnie 33–40, ~80 h)
-
-*Cel:* Jedno solidne portfolio do pokazania rekruterowi.
-
-*Projekt \#3 — System rezerwacji (książek, sal, restauracji):*
+*Projekt flagowy — Booking System API (rezerwacja książek/sal/restauracji):*
 
 #table(
   columns: (0.3fr, 2fr),
   inset: 6pt,
   stroke: none,
-  [✅], [Rejestracja i logowanie użytkowników (JWT)],
+  [✅], [JWT — rejestracja i logowanie użytkowników],
   [✅], [CRUD zasobów (np. pokoje, książki)],
   [✅], [System rezerwacji z walidacją dostępności],
-  [✅], [Role: Admin, User],
+  [✅], [Role: Admin / User],
+  [✅], [EF Core + PostgreSQL],
   [✅], [Paginacja, filtrowanie, sortowanie],
-  [✅], [Testy jednostkowe (min. 15)],
-  [✅], [Docker (docker-compose: API + baza)],
-  [✅], [README z diagramem architektury],
+  [✅], [10–15 testów jednostkowych (xUnit)],
   [✅], [Swagger z opisami endpointów],
+  [✅], [README z instrukcją uruchomienia],
 )
 
-*Struktura repo na GitHubie:*
+#table(
+  columns: (0.6fr, 2fr),
+  inset: 6pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Tydzień*], [*Cel*],
+  [9], [Modele, baza, podstawowe endpointy CRUD],
+  [10], [Autoryzacja JWT, role Admin/User],
+  [11], [Testy jednostkowe, obsługa błędów, paginacja],
+  [12], [README, porządek w kodzie, *zacznij aplikować* (5–10 ofert/tydz.)],
+)
+
+*Struktura repo:*
 
 #code-block("NaukaBackend/
-├── TaskManagerAPI/       (projekt 1)
-├── ECommerceAPI/         (projekt 2)
-├── BookingSystemAPI/     (projekt 3 — flagowy)
+├── HelloWorld/           (Faza 0)
+├── TaskManagerAPI/       (Projekt 1)
+├── BookingSystemAPI/     (Projekt flagowy)
 └── README.md")
 
-== FAZA 8: DevOps lite + chmura (tygodnie 41–44, ~30 h)
+== FAZA 4: Rekrutacja — Miesiąc 4 (tygodnie 13–16, ~144 h)
 
-*Cel:* Wyróżnić się na rynku juniorów.
+*Cel:* Znaleźć pracę lub staż.
 
-*Tematy:* Docker (Dockerfile, docker-compose), GitHub Actions (build + test), Azure App Service + Azure SQL lub AWS Free Tier.
+#table(
+  columns: (0.6fr, 2fr),
+  inset: 7pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Godziny/dzień*], [*Aktywność*],
+  [3 h], [Dopracowanie portfolio, poprawki po feedbacku],
+  [2 h], [Aplikowanie — CV, listy, LinkedIn, 5–10 ofert/tydz.],
+  [1 h], [Przygotowanie do rozmów (pytania, live coding)],
+)
 
-*Zadanie:* Wdróż Projekt \#3 na Azure/AWS i dodaj badge w README.
+=== Strategia szybkiej pracy
 
-== FAZA 9: Przygotowanie do rekrutacji (tygodnie 45–48, ~30 h)
++ *Aplikuj wcześnie* — po 2 miesiącach (Task Manager API) na staże i programy juniorskie
++ *LinkedIn od dnia 1* — Open to Work, link do GitHub, posty o postępach
++ *Staż > czekanie na idealny etat* — 6 mies. stażu = „6 mies. doświadczenia" w CV
++ *Priorytet ofert:* „projekty własne mile widziane", programy juniorskie (EPAM, Sii, Comarch, Reply)
++ *Angielski 30 min/dzień* — czytanie dokumentacji Microsoft po angielsku
 
-*Cel:* Dostać się na rozmowę i ją przejść.
-
-*Szablon CV (1 strona):*
+=== Szablon CV (1 strona — projekty na górze!)
 
 #block(
   fill: rgb("#f5f5f5"),
@@ -287,39 +345,36 @@ GET    /api/tasks?status=done&priority=high")
   #raw(block: true, lang: "text", "[Imię Nazwisko]
 Junior .NET Backend Developer
 
-EDUKACJA:
-Magister [kierunek], [uczelnia], [rok]
+PROJEKTY:
+1. Booking System API — ASP.NET Core, EF Core, JWT, PostgreSQL
+   GitHub: github.com/...
+2. Task Manager API — ASP.NET Core, EF Core, REST
+   GitHub: github.com/...
 
 UMIEJĘTNOŚCI:
-C#, ASP.NET Core, Entity Framework Core, SQL Server,
-REST API, Git, xUnit, Docker, Azure (podstawy)
+C#, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL,
+REST API, Git, xUnit
 
-PROJEKTY:
-1. Booking System API — ASP.NET Core, EF Core, JWT, Docker
-   GitHub: github.com/...
-2. E-Commerce API — ...
-3. Task Manager API — ...
+EDUKACJA:
+Magister [kierunek], [uczelnia], [rok]
 
 JĘZYKI: Polski (native), Angielski (B1/B2)")
 ]
 
-*Przygotowanie do rozmów:*
+=== Przygotowanie do rozmów
+
 - Pytania: class vs struct, DI, migracje EF, metody HTTP, REST
 - Live coding: odwrócenie stringa, FizzBuzz, proste LINQ
 - Opowiadanie o projektach (2 minuty per projekt)
 
-*Gdzie szukać pracy:*
+=== Gdzie szukać pracy
+
 - justjoin.it — filtr: junior, .NET, backend
-- nofluffjobs.com
-- bulldogjob.pl
-- pracuj.pl
-- theprotocol.it
-- LinkedIn (Open to Work)
-- Grupy FB: „Praca w IT", „IT Jobs Poland"
+- nofluffjobs.com · bulldogjob.pl · pracuj.pl · theprotocol.it
+- LinkedIn (Open to Work) · Grupy FB: „Praca w IT", „IT Jobs Poland"
+- Programy juniorskie: EPAM, Sii, Comarch, Reply, Capgemini
 
-*Strategia:* 5–10 aplikacji tygodniowo. Priorytet: oferty z „projekty własne/staż". Rozważ staże (Reply, EPAM, Sii, Comarch).
-
-= Tygodniowy harmonogram (2 h/dzień)
+= Tygodniowy harmonogram — 6 h/dzień
 
 #table(
   columns: (0.8fr, 2fr, 0.6fr),
@@ -327,16 +382,40 @@ JĘZYKI: Polski (native), Angielski (B1/B2)")
   stroke: 0.5pt + gray,
   fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
   [*Dzień*], [*Aktywność*], [*Czas*],
-  [Poniedziałek], [Teoria (kurs/wideo) + kodowanie ćwiczeń], [2 h],
-  [Wtorek], [Kodowanie projektu], [2 h],
-  [Środa], [Teoria + notatki + SQL], [2 h],
-  [Czwartek], [Kodowanie projektu], [2 h],
-  [Piątek], [Kodowanie projektu + Git commit + README], [2 h],
-  [Sobota], [Projekt / powtórka], [2–3 h],
-  [Niedziela], [Wolne lub lekka powtórka], [0–1 h],
+  [Pon–Pt], [2 h teoria + 4 h kodowanie (projekt/ćwiczenia)], [6 h],
+  [Sobota], [6 h — większy projekt lub dokończenie tygodnia], [6 h],
+  [Niedziela], [Wolne (max 2 h lekkiej powtórki)], [0–2 h],
 )
 
-*Zasada:* 70% czasu = pisanie kodu, 30% = teoria/wideo.
+*Przykładowy dzień roboczy:*
+
+#code-block("08:00–10:00  Teoria + notatki (Microsoft Learn / wideo)
+10:00–12:00  Kodowanie projektu
+12:00–13:00  Przerwa
+13:00–15:00  Kodowanie projektu
+15:00–16:00  Git commit, README, powtórka")
+
+#v(0.3em)
+#text(size: 9.5pt, fill: rgb("#c05621"))[
+  *Uwaga:* 6 h × 6 dni = OK przez 3–4 miesiące. Niedziela wolna — wypalenie po 6–8 tygodniach bez przerwy to realne ryzyko.
+]
+
+= Plan na pierwsze 7 dni
+
+#table(
+  columns: (0.5fr, 2fr),
+  inset: 7pt,
+  stroke: 0.5pt + gray,
+  fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
+  [*Dzień*], [*Zadanie (6 h)*],
+  [1], [Microsoft Learn C\# moduły 1–3 + 10 małych programów konsolowych],
+  [2], [C\# moduły 4–6 + kalkulator, lista To-Do],
+  [3], [OOP: klasy, dziedziczenie + mini system biblioteczny],
+  [4], [SQL na SQLBolt (lekcje 1–8) + ćwiczenia w pgAdmin],
+  [5], [SQL dalej + baza sklepu (tabele, JOINy)],
+  [6], [Powtórka C\# + SQL, poprawki projektów, Git commit],
+  [7], [Wolne lub max 2 h powtórki],
+)
 
 = Darmowe zasoby — zestaw startowy
 
@@ -353,7 +432,7 @@ JĘZYKI: Polski (native), Angielski (B1/B2)")
   [Git], [GitHub Skills (skills.github.com)],
   [YouTube EN], [IAmTimCorey, Les Jackson, Raw Coding],
   [YouTube PL], [Samuraj Programowania, DevMentorPL],
-  [Algorytmy], [LeetCode — łatwe zadania (opcjonalnie)],
+  [Algorytmy], [LeetCode — łatwe zadania, max 30 min/dzień],
   [Społeczność], [r/dotnet, Discord .NET],
 )
 
@@ -366,11 +445,12 @@ JĘZYKI: Polski (native), Angielski (B1/B2)")
   fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
   [*Masz*], [*Brakuje*],
   [Magister (wymóg formalny ✓)], [Praktycznego kodu],
-  [Motywacja i czas na naukę], [Portfolio na GitHubie],
+  [6 h/dzień — intensywna nauka], [Portfolio na GitHubie],
   [Polski język (rynek lokalny)], [Doświadczenia komercyjnego],
+  [Środowisko zainstalowane (Faza 0 ✓)], [Konta GitHub + repo zdalne],
 )
 
-*Jak to obejść:* 2–3 dobre projekty na GitHubie z README (PL + EN) zastępują „0 lat doświadczenia" u wielu pracodawców. Rekruter patrzy na kod, nie tylko na dyplom.
+*Jak to obejść:* 1–2 dobre projekty na GitHubie z README (PL + EN) + wczesne aplikowanie na staże zastępują „0 lat doświadczenia".
 
 = Mapa drogi — podsumowanie
 
@@ -380,31 +460,29 @@ JĘZYKI: Polski (native), Angielski (B1/B2)")
   stroke: 0.5pt + gray,
   fill: (x, y) => if y == 0 { rgb("#e2e8f0") },
   [*Okres*], [*Co robisz*],
-  [Miesiąc 1–2], [C\# podstawy + OOP],
-  [Miesiąc 3], [SQL + bazy danych],
-  [Miesiąc 4–5], [ASP.NET Core Web API],
-  [Miesiąc 6], [Entity Framework Core],
-  [Miesiąc 7], [Git + testy + Projekt 1 i 2],
-  [Miesiąc 8–9], [Projekt flagowy (nr 3)],
-  [Miesiąc 9–10], [Docker + Azure + CV + aplikowanie],
+  [Miesiąc 1], [C\# + OOP + SQL (fundamenty)],
+  [Miesiąc 2], [ASP.NET Core Web API + EF Core + Projekt 1],
+  [Miesiąc 3], [Projekt flagowy + testy + *aplikowanie*],
+  [Miesiąc 4], [Rekrutacja na pełnych obrotach + rozmowy],
+  [Miesiąc 5+], [Staż / praca / Docker/Azure jeśli czas],
 )
 
-= Pierwsze 3 kroki — zrób DZIŚ
+= Następne kroki — TERAZ
 
-+ *Zainstaluj .NET SDK* i utwórz pierwszy projekt:
++ *Dokończ Fazę 0:* `gh auth login` → utwórz repo na GitHubie → zainstaluj C\# Dev Kit w Cursor
++ *Dzień 1 (dziś):* Microsoft Learn C\# moduły 1–3 + 10 małych programów w folderze `cwiczenia/`
++ *Commituj codziennie* — nawet małe zmiany budują nawyk i historię dla rekrutera
 
-#code-block("dotnet new console -n HelloWorld
-cd HelloWorld
+#code-block("cd NaukaBackend
+dotnet new console -n Cwiczenie01 -o cwiczenia/Cwiczenie01
+cd cwiczenia/Cwiczenie01
 dotnet run")
-
-+ *Załóż GitHub* i repo `NaukaBackend`
-+ *Zacznij ścieżkę* Microsoft Learn — C\# Part 1 (moduł 1 dziś)
 
 #v(1.5em)
 #line(length: 100%, stroke: 0.5pt + gray)
 #v(0.5em)
 #align(center)[
   #text(size: 9pt, fill: gray)[
-    Dokument wygenerowany: NaukaBackend · Plan nauki Backend .NET/C\# · 2026
+    NaukaBackend · Plan intensywny 6 h/dzień · Backend .NET/C\# · 2026
   ]
 ]
